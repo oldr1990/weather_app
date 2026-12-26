@@ -1,0 +1,10 @@
+#Sat Dec 26 19:07:11 EET 2026
+base.2=D\:\\Projects\\monitor\\client-android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
+path.2=2/classes.dex
+base.1=D\:\\Projects\\monitor\\client-android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+path.1=0/classes.dex
+base.0=D\:\\Projects\\monitor\\client-android\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+renamed.2=classes3.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

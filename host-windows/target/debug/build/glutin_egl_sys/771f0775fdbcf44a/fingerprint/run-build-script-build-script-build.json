@@ -1,0 +1,1 @@
+{"rustc":5359541025458851616,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[7191709312698686449,"build_script_build",false,14705987303559197834]],"local":[{"RerunIfChanged":{"output":"debug\\build\\glutin_egl_sys/771f0775fdbcf44a\\run\\stdout","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

@@ -1,0 +1,1 @@
+cargo:rustc-link-search=native=D:\Projects\monitor\host-windows\target\release\build\zero_lag_host/2648b5204879fbd3\out

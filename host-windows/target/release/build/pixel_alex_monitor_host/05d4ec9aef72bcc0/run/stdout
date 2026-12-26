@@ -1,0 +1,5 @@
+cargo:rerun-if-changed=assets/app.ico
+cargo:rerun-if-changed=assets/app.rc
+cargo:rerun-if-changed=assets/icon_64.png
+cargo:rustc-link-search=native=D:\Projects\monitor\host-windows\target\release\build\pixel_alex_monitor_host/05d4ec9aef72bcc0\out
+cargo:rustc-link-arg=D:\Projects\monitor\host-windows\target\release\build\pixel_alex_monitor_host/05d4ec9aef72bcc0\out\app_icon.o

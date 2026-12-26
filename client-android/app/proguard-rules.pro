@@ -1,0 +1,1 @@
+# Keep minimal ProGuard rules

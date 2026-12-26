@@ -28,12 +28,12 @@
 
 All multi-byte integers are **Big-Endian (Network Byte Order)**.
 
-### A. Host -> Client (Video Stream)
+### A. Host -> Client (Video & Audio Stream)
 | Offset | Size | Type | Description |
 | :--- | :--- | :--- | :--- |
 | `0` | 4 bytes | `uint32` | `payload_length` (size of Type + Data) |
-| `4` | 1 byte | `uint8` | `packet_type`: `0x01` = Video NAL Frame, `0x02` = Codec Config (SPS/PPS) |
-| `5` | `N` bytes | `byte[]` | Raw Annex-B H.264/HEVC NAL unit(s) |
+| `4` | 1 byte | `uint8` | `packet_type`: `0x01` = Video NAL Frame, `0x02` = Codec Config (SPS/PPS), `0x03` = Raw Audio PCM (`48 kHz`, `16-bit LE`, Stereo) |
+| `5` | `N` bytes | `byte[]` | Raw Annex-B H.264/HEVC NAL unit(s) or raw 48 kHz 16-bit LE Stereo PCM samples |
 
 ### B. Client -> Host (Touch & S Pen Input)
 Fixed **17-byte** packet sent immediately on every `MotionEvent`:

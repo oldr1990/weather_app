@@ -13,7 +13,7 @@ This file defines mandatory engineering constraints, build verification loops, a
 
 ## 2. Hard Engineering Constraints (DO NOT VIOLATE)
 1. **Zero Buffering Policy:**
-   - Never add jitter buffers, frame queues, audio streams, or smoothing delays on either host or client.
+   - Never add jitter buffers, frame queues, or smoothing delays on either host or client. Optional audio streaming must use raw uncompressed PCM over WASAPI Loopback -> Android `AudioTrack` (`PERFORMANCE_MODE_LOW_LATENCY`) with zero codec lookahead or jitter buffering.
    - Always set `TCP_NODELAY = 1` on TCP sockets.
    - On Android `MediaCodec`, always configure `MediaFormat.KEY_LOW_LATENCY` (`"low-latency"`) = `1` and `MediaFormat.KEY_PRIORITY` = `0`.
    - Always render to `SurfaceView` (never `TextureView` or Jetpack Compose `AndroidView` wrappers that add composition latency).
